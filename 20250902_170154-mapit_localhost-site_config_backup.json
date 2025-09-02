@@ -1,0 +1,11 @@
+{
+ "allow_weak_password": 1,
+ "db_host": "db",
+ "db_name": "_eca6b312bcd2370b",
+ "db_password": "h3KpQmwGQO9HntXt",
+ "db_type": "mariadb",
+ "db_user": "_eca6b312bcd2370b",
+ "developer_mode": 1,
+ "enable_scheduler": 1,
+ "server_script_enabled": true
+}
